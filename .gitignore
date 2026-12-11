@@ -26,3 +26,7 @@ _site/
 # Local tooling, should you add any later
 node_modules/
 .cache/
+# Environment / secrets
+.env
+.env.*
+!.env.example
