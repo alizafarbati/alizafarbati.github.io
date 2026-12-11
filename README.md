@@ -1,12 +1,12 @@
-# AliZafar780.github.io
+# alizafarbati.github.io
 
 <p align="center">
-  <a href="https://AliZafar780.github.io">
+  <a href="https://alizafarbati.github.io/">
     <img src="https://img.shields.io/badge/Live-Site-00ff88?style=for-the-badge&logo=github&logoColor=white" alt="Live Site">
   </a>
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/github/deployments/AliZafar780/AliZafar780.github.io/github-pages?style=for-the-badge&label=Deploy" alt="Deploy Status">
-  <img src="https://img.shields.io/github/last-commit/AliZafar780/AliZafar780.github.io?style=for-the-badge&label=Updated" alt="Last Commit">
+  <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/github/deployments/alizafarbati/alizafarbati.github.io/github-pages?style=for-the-badge&label=Deploy" alt="Deploy Status">
+  <img src="https://img.shields.io/github/last-commit/alizafarbati/alizafarbati.github.io?style=for-the-badge&label=Updated" alt="Last Commit">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
@@ -16,15 +16,17 @@
 
 ---
 
-## 🌐 Live Site
+## Live Site
 
-**→ [AliZafar780.github.io](https://AliZafar780.github.io)**
+**→ [alizafarbati.github.io](https://alizafarbati.github.io/)**
 
 Personal portfolio and professional presence for **Ali Zafar** — Security Researcher, AI Systems Architect, and Photographer.
 
+> This repository is named `<username>.github.io`, which is what makes GitHub Pages serve it at the **domain root**. Renaming it breaks the root URL and demotes the site to a `/<repo>/` subpath.
+
 ---
 
-## ✨ Features
+## Features
 
 - **Dark theme** with cyber-green (`#00ff88`) accent — easy on the eyes, built for extended browsing
 - **Fully responsive** — optimized for desktop, tablet, and mobile via Bootstrap 5.2
@@ -32,13 +34,14 @@ Personal portfolio and professional presence for **Ali Zafar** — Security Rese
 - **Interactive skill bars** — CSS progress bars with Intersection Observer–based animation
 - **Project showcase** — hover-reveal cards with tag metadata
 - **Photography gallery** — grid layout with placeholder imagery (ready for real photos)
-- **SEO-optimized** — Open Graph, Twitter Cards, JSON-LD structured data, meta keywords/description
+- **SEO-optimized** — Open Graph, Twitter Cards, canonical URL, JSON-LD structured data
+- **Social preview card** — committed 1200×630 `assets/og-image.png`, so link previews render instead of falling back to a bare URL
 - **Accessibility-minded** — ARIA labels, semantic HTML, keyboard-friendly navigation
 - **Custom 404 page** — matches the site's dark theme with glitch aesthetics
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |:-----------|:--------|
@@ -51,12 +54,15 @@ Personal portfolio and professional presence for **Ali Zafar** — Security Rese
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 .
-├── index.html          # Main portfolio page (single-page application)
+├── index.html          # Main portfolio page (single-page)
 ├── 404.html            # Custom 404 error page
+├── assets/
+│   └── og-image.png    # 1200×630 social preview card
+├── .nojekyll           # Bypass Jekyll processing on GitHub Pages
 ├── README.md           # You are here
 ├── LICENSE             # MIT license
 ├── SECURITY.md         # Vulnerability disclosure policy
@@ -66,12 +72,12 @@ Personal portfolio and professional presence for **Ali Zafar** — Security Rese
 
 ---
 
-## 🚀 Local Development
+## Local Development
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AliZafar780/AliZafar780.github.io.git
-cd AliZafar780.github.io
+git clone https://github.com/alizafarbati/alizafarbati.github.io.git
+cd alizafarbati.github.io
 
 # 2. Serve locally (choose one)
 # Option A: Python 3
@@ -91,7 +97,7 @@ No build step required — this is a static site. Edit, save, and refresh.
 
 ---
 
-## 🎨 Customization Guide
+## Customization Guide
 
 ### Colors & Theme
 Edit CSS custom properties in the `:root` block of `index.html`:
@@ -118,40 +124,49 @@ Replace the `.photo-placeholder` divs with `<img>` tags:
 <img src="assets/photos/your-photo.jpg" alt="Photo description" class="img-fluid">
 ```
 
+### Regenerating the Social Preview Card
+`assets/og-image.png` is 1200×630. Keep that aspect ratio (1.91:1) — the major platforms crop outside it. Update `og:image` and `twitter:image` in `index.html` together with the file.
+
 ---
 
-## 🚢 Deployment
+## Deployment
 
-This site is deployed via **GitHub Pages** from the `main` branch:
+This site is deployed via **GitHub Pages** from the `main` branch, root path:
 
-1. Push changes to `main`:
-   ```bash
-   git add .
-   git commit -m "Update portfolio"
-   git push origin main
-   ```
-2. GitHub Actions (if configured) or GitHub's auto-deploy will publish
-3. Changes are live at `https://AliZafar780.github.io` within minutes
+| Setting | Value |
+|:--------|:------|
+| Source | Deploy from a branch |
+| Branch | `main` |
+| Folder | `/ (root)` |
+| Canonical URL | `https://alizafarbati.github.io/` |
+
+```bash
+git add .
+git commit -m "Update portfolio"
+git push origin main
+```
+
+Changes are live at `https://alizafarbati.github.io/` within a minute or two of the Pages build completing.
 
 ### Custom Domain (Optional)
-To use a custom domain:
-1. Add a `CNAME` file with your domain (e.g., `alizafar.com`)
+1. Add a `CNAME` file containing only your domain (e.g. `alizafar.com`)
 2. Configure DNS `A` records pointing to GitHub Pages IPs:
    - `185.199.108.153`
    - `185.199.109.153`
    - `185.199.110.153`
    - `185.199.111.153`
-3. Or use a `CNAME` record pointing to `AliZafar780.github.io`
+3. Or use a `CNAME` record pointing to `alizafarbati.github.io`
+4. In **Settings → Pages**, enable **Enforce HTTPS**
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, suggestions, and bug reports are welcome.
 
